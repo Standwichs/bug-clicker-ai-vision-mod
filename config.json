@@ -1,0 +1,30 @@
+﻿{
+    "provider":  "openai",
+    "baseUrl":  "https://api.openai.com/v1",
+    "apiKey":  "",
+    "model":  "gpt-4o-mini",
+    "mode":  "hint",
+    "intervalSeconds":  300,
+    "hint":  "叮～点我一下",
+    "hintIdleMs":  8000,
+    "hintWindowSec":  30,
+    "maxWidth":  1400,
+    "maxChars":  60,
+    "skipIdleMinutes":  3,
+    "skipUnchanged":  true,
+    "keepReplyMinutes":  15,
+    "characterId":  "",
+    "dataDir":  "",
+    "persona":  "这是一段默认人格设定文本",
+    "extraPrompt":  "",
+    "memoryEnabled":  false,
+    "memoryTurns":  6,
+    "memoryKeep":  40,
+    "logKeepDays":  7,
+    "targetMode":  "random",
+    "aiCharacters":  [
+
+                     ],
+    "timeoutSec":  60,
+    "clickRevertMinutes":  0.5
+}
